@@ -15,7 +15,7 @@
     --cream: #FAFAF7; --dark: #1A1209; --text: #2D2018;
     --text-light: #8C7060; --border: #E8DDD5; --white: #FFFFFF;
   }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; overflow-x: clip; }
   body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; overflow-x: hidden; }
 
   nav {
@@ -53,6 +53,7 @@
 
   .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--orange-pale); border: 1px solid rgba(232,98,10,0.2); color: var(--orange); font-size: 0.8rem; font-weight: 500; padding: 6px 14px; border-radius: 100px; margin-bottom: 24px; }
   .hero-badge::before { content: '★'; }
+  .hero-badge.eet::before { content: '✓'; }
 
   .hero h1 { font-family: 'Fraunces', serif; font-size: clamp(2.8rem, 5vw, 4.2rem); font-weight: 900; line-height: 1.1; color: var(--dark); margin-bottom: 24px; }
   .hero h1 em { font-style: italic; color: var(--orange); }
@@ -157,6 +158,37 @@
   .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
   .fade-in.visible { opacity: 1; transform: translateY(0); }
 
+
+  /* EET – výrazný pruh a sekce */
+  .eet-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 101; height: 40px; display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--orange); color: #fff; font-size: 0.9rem; font-weight: 500; text-decoration: none; padding: 0 16px; text-align: center; }
+  .eet-bar strong { font-weight: 700; }
+  .eet-bar .eet-bar-cta { background: #fff; color: var(--orange); border-radius: 100px; padding: 2px 12px; font-weight: 700; font-size: 0.8rem; white-space: nowrap; }
+  nav { top: 40px !important; }
+  .hero { margin-top: 40px; }
+  .eet-hero { background: var(--dark); color: #fff; padding: 80px 48px; position: relative; overflow: hidden; }
+  .eet-hero::after { content: ''; position: absolute; right: -120px; top: -120px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(232,98,10,0.45), transparent 70%); }
+  .eet-hero-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; align-items: center; position: relative; z-index: 1; }
+  .eet-kicker { display: inline-block; background: var(--orange); color: #fff; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 14px; border-radius: 100px; margin-bottom: 20px; }
+  .eet-hero h2 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4.5vw, 3.6rem); line-height: 1.05; font-weight: 900; margin-bottom: 18px; }
+  .eet-hero h2 em { color: var(--orange-light); font-style: italic; }
+  .eet-hero p.lead { color: rgba(255,255,255,0.78); font-size: 1.1rem; margin-bottom: 28px; max-width: 560px; }
+  .eet-checks { list-style: none; display: grid; gap: 12px; margin-bottom: 32px; }
+  .eet-checks li { display: flex; gap: 12px; align-items: flex-start; font-size: 1rem; }
+  .eet-checks li::before { content: '✓'; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--orange); color: #fff; font-weight: 700; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+  .eet-count { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 40px 32px; text-align: center; }
+  .eet-count .num { font-family: 'Fraunces', serif; font-size: 6rem; font-weight: 900; line-height: 1; color: var(--orange-light); }
+  .eet-count .lbl { font-size: 1.05rem; color: rgba(255,255,255,0.85); margin-top: 6px; }
+  .eet-count .date { margin-top: 18px; font-size: 0.85rem; color: rgba(255,255,255,0.55); }
+  .eet-hero .btn-primary { display: inline-flex; }
+  @media (max-width: 900px) {
+    .eet-bar { font-size: 0.78rem; gap: 8px; }
+    .eet-bar .eet-bar-cta { display: none; }
+    .eet-bar .eet-bar-long { display: none; }
+    .eet-bar { white-space: nowrap; overflow: hidden; }
+    .eet-hero { padding: 56px 24px; }
+    .eet-hero-inner { grid-template-columns: 1fr; gap: 32px; }
+    .eet-count .num { font-size: 4.5rem; }
+  }
   @media (max-width: 900px) {
     nav { padding: 16px 24px; }
     .nav-links { display: none; }
@@ -174,12 +206,13 @@
 </style>
 </head>
 <body>
+<a href="#eet" class="eet-bar"><span>🧾 <strong>EET 2.0 od 1. 1. 2027</strong><span class="eet-bar-long"> — Číšník POS je připravený</span><span class="eet-days-inline"></span></span><span class="eet-bar-cta">Zjistit víc →</span></a>
 
 <nav>
   <a href="#" class="nav-logo">🍺 Číšník<span>POS</span></a>
   <ul class="nav-links">
     <li><a href="#funkce">Funkce</a></li>
-    <li><a href="#cenik">Funkce</a></li>
+    <li><a href="#eet">EET 2.0</a></li>
     <li><a href="https://apps.apple.com/cz/app/cisnik-pos/id6760232222?l=cs" target="_blank" class="nav-cta">Stáhnout</a></li>
   </ul>
 </nav>
@@ -188,6 +221,7 @@
   <div class="hero-inner">
     <div>
       <div class="hero-badge">5,0 ★ na App Store</div>
+      <div class="hero-badge eet" style="margin-left:8px;">Připraveno na EET 2.0</div>
       <h1>Pokladna pro hospody<br>a <em>restaurace</em></h1>
       <p class="hero-sub">Jednoduchá iOS appka která zvládne stoly, objednávky, účtenky i tisk — jednoduše a bez komplikací. Teď i s EET 2.0.</p>
       <div class="hero-actions">
@@ -219,6 +253,45 @@
   </div>
 </section>
 
+<section class="eet-hero" id="eet">
+  <div class="eet-hero-inner">
+    <div>
+      <span class="eet-kicker">Nové · EET 2.0</span>
+      <h2>EET se vrací.<br>Vy jste <em>připravení.</em></h2>
+      <p class="lead">Od 1. 1. 2027 musí tržby znovu evidovat tisíce hospod, kaváren a restaurací. S Číšníkem POS to zvládnete přímo z iPhonu nebo iPadu — bez nové pokladny a bez počítače.</p>
+      <ul class="eet-checks">
+        <li>Každá platba se automaticky odešle Finanční správě, na účtence je potvrzovací kód</li>
+        <li>Vypadne internet? Tržby se uloží a odešlou samy, appka hlídá zákonnou lhůtu 48 hodin</li>
+        <li>Storno účtenky jedním přejetím prstu</li>
+        <li>Stačí zadat EIČ a nahrát certifikát z portálu MOJE daně</li>
+      </ul>
+      <a href="https://apps.apple.com/cz/app/cisnik-pos/id6760232222?l=cs" class="btn-primary" target="_blank">Stáhnout z App Store</a>
+    </div>
+    <div class="eet-count">
+      <div class="num" id="eet-days">–</div>
+      <div class="lbl" id="eet-days-label">dní do spuštění EET 2.0</div>
+      <div class="date">Ostrý provoz od 1. ledna 2027</div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var start = new Date('2027-01-01T00:00:00+01:00');
+  var days = Math.ceil((start - new Date()) / 86400000);
+  var num = document.getElementById('eet-days'), lbl = document.getElementById('eet-days-label'), inl = document.querySelector('.eet-days-inline');
+  function word(n){ return n === 1 ? 'den' : (n >= 2 && n <= 4 ? 'dny' : 'dní'); }
+  if (days > 0) {
+    num.textContent = days;
+    lbl.textContent = word(days) + ' do spuštění EET 2.0';
+    if (inl) inl.textContent = ' · zbývá ' + days + ' ' + word(days);
+  } else {
+    num.textContent = '✓';
+    lbl.textContent = 'EET 2.0 platí — Číšník POS eviduje tržby';
+  }
+})();
+</script>
+
+
 <div class="divider"></div>
 
 <section class="section" id="funkce">
@@ -226,6 +299,11 @@
   <h2 class="section-title">Vše co hospoda potřebuje,<br>nic navíc</h2>
   <p class="section-sub">Navrženo pro české prostředí — pro hospodské kteří chtějí jednoduchou a spolehlivou evidenci bez zbytečné složitosti.</p>
   <div class="features-grid">
+    <div class="feature-card fade-in" style="border:2px solid var(--orange);">
+      <span class="feature-icon">🧾</span>
+      <h3>EET 2.0 přímo z telefonu</h3>
+      <p>Evidence tržeb podle zákona platného od 1. 1. 2027. Každá platba se odešle Finanční správě a na účtence je potvrzovací kód. Při výpadku internetu se tržby uloží a odešlou samy — včetně hlídání 48hodinové lhůty a storna účtenek.</p>
+    </div>
     <div class="feature-card fade-in">
       <span class="feature-icon">🪑</span>
       <h3>Stoly a objednávky</h3>
@@ -383,7 +461,7 @@
   <div class="footer-logo">🍺 Číšník<span>POS</span></div>
   <ul class="footer-links">
     <li><a href="#funkce">Funkce</a></li>
-    <li><a href="#cenik">Funkce</a></li>
+    <li><a href="#eet">EET 2.0</a></li>
     <li><a href="https://apps.apple.com/cz/app/cisnik-pos/id6760232222?l=cs" target="_blank">App Store</a></li>
     <li><a href="https://sites.google.com/view/cisnik/domovsk%C3%A1-str%C3%A1nka" target="_blank">Ochrana soukromí</a></li>
   </ul>
