@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Číšník Lite pro Android – pokladna s EET 2.0 – Číšník POS</title>
+<meta name="description" content="Číšník Lite pro Android s podporou EET 2.0 od 1. 1. 2027: stoly, účty, tisk, víc tabletů v jedné Wi-Fi a bony do kuchyně. Zdarma po dobu testování.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍺</text></svg>">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --orange: #E8620A; --orange-light: #FF7A1F; --orange-pale: #FFF4EC;
+    --cream: #FAFAF7; --dark: #1A1209; --text: #2D2018;
+    --text-light: #8C7060; --border: #E8DDD5;
+  }
+  body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 48px; border-bottom: 1px solid var(--border); }
+  .nav-logo { font-family: 'Fraunces', serif; font-size: 1.4rem; font-weight: 700; color: var(--dark); text-decoration: none; }
+  .nav-logo span { color: var(--orange); }
+  nav a.back { color: var(--text-light); text-decoration: none; font-size: 0.9rem; }
+  nav a.back:hover { color: var(--orange); }
+  main { max-width: 960px; margin: 0 auto; padding: 64px 32px 80px; }
+  .badge { display: inline-block; background: var(--orange-pale); border: 1px solid rgba(232,98,10,0.2); color: var(--orange); font-size: 0.8rem; font-weight: 500; padding: 6px 14px; border-radius: 100px; margin-bottom: 20px; }
+  h1 { font-family: 'Fraunces', serif; font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 900; line-height: 1.1; color: var(--dark); margin-bottom: 20px; }
+  h1 em { font-style: italic; color: var(--orange); }
+  .lead { font-size: 1.1rem; color: var(--text-light); max-width: 620px; font-weight: 300; margin-bottom: 32px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; background: var(--dark); color: white; padding: 16px 28px; border-radius: 14px; text-decoration: none; font-weight: 500; transition: transform 0.2s, background 0.2s; }
+  .btn:hover { background: var(--orange); transform: translateY(-2px); }
+  .meta { color: var(--text-light); font-size: 0.85rem; margin-top: 14px; }
+  h2 { font-family: 'Fraunces', serif; font-size: 1.8rem; font-weight: 800; color: var(--dark); margin: 64px 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: white; border: 1px solid var(--border); border-radius: 20px; padding: 26px; }
+  .card .ico { font-size: 1.8rem; margin-bottom: 10px; }
+  .card h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--dark); margin-bottom: 6px; }
+  .card p { color: var(--text-light); font-size: 0.9rem; font-weight: 300; }
+  ol.steps { counter-reset: s; list-style: none; display: grid; gap: 12px; }
+  ol.steps li { counter-increment: s; background: white; border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px 16px 64px; position: relative; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 20px; top: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--orange); color: white; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .note { background: var(--orange-pale); border: 1px solid rgba(232,98,10,0.2); border-radius: 16px; padding: 18px 22px; font-size: 0.95rem; }
+  ul.plain { padding-left: 20px; display: grid; gap: 6px; }
+  .video { margin: 48px 0 0; border-radius: 20px; overflow: hidden; border: 1px solid var(--border); background: #F5F0EA; }
+  .video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  @media (max-width: 700px) { .video { max-width: 420px; margin-left: auto; margin-right: auto; } .video video { aspect-ratio: 9 / 16; } }
+  code { font-size: 0.8rem; word-break: break-all; background: white; border: 1px solid var(--border); border-radius: 8px; padding: 2px 6px; }
+  footer { border-top: 1px solid var(--border); padding: 32px 48px; color: var(--text-light); font-size: 0.85rem; text-align: center; }
+  footer a { color: var(--text-light); }
+  @media (max-width: 700px) { nav, footer { padding: 16px 20px; } main { padding: 40px 20px 60px; } }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">🍺 Číšník<span>POS</span></a>
+  <a href="index.html" class="back">← Verze pro iPhone a iPad</a>
+</nav>
+<main>
+  <div class="badge">🧾 Podpora EET 2.0 · Android · zdarma po dobu testování</div>
+  <h1>Pokladna s EET&nbsp;2.0<br>pro <em>Android</em></h1>
+  <p class="lead"><strong style="color:var(--dark);font-weight:500">Číšník Lite</strong> je připravený na EET 2.0, které platí od 1. 1. 2027. Stoly, účty a tisk účtenek na tabletu nebo telefonu s Androidem. Víc zařízení v jedné Wi-Fi: hlavní pokladna na baru a číšníci s mobilem v ruce. Objednávky jídla jdou rovnou na tiskárnu v kuchyni.</p>
+  <a href="mailto:vyvoj@dameappku.cz?subject=%C4%8C%C3%AD%C5%A1n%C3%ADk%20Lite%20pro%20Android&amp;body=Dobr%C3%BD%20den%2C%0A%0AM%C3%A1m%20z%C3%A1jem%20o%20aplikaci%20%C4%8C%C3%AD%C5%A1n%C3%ADk%20Lite%20pro%20Android.%0A%0An%C3%A1zev%20podniku%3A%20%0Apo%C4%8Det%20tablet%C5%AF%2Fmobil%C5%AF%3A%20%0A" class="btn">✉️ Napište si o aplikaci</a>
+  <p class="meta">Aplikace je ve zkušebním provozu. Napište na <a href="mailto:vyvoj@dameappku.cz" style="color:inherit">vyvoj@dameappku.cz</a> a instalační soubor vám pošleme e-mailem. Android 8.0 a novější, instaluje se mimo Google Play.</p>
+
+  <div class="video">
+    <video id="promo" controls playsinline preload="none" poster="cisnik-lite-video.jpg" aria-label="Ukázka aplikace Číšník Lite (42 s)">
+      <source src="cisnik-lite-video.mp4" type="video/mp4">
+    </video>
+  </div>
+  <p class="meta">Ukázka aplikace, 42 sekund. Na účtence je testovací prostředí EET Finanční správy.</p>
+  <script>
+    // Na mobilu verze na výšku.
+    if (matchMedia('(max-width: 700px)').matches) {
+      var v = document.getElementById('promo');
+      v.poster = 'cisnik-lite-video-mobil.jpg';
+      v.querySelector('source').src = 'cisnik-lite-video-mobil.mp4';
+      v.load();
+    }
+  </script>
+
+  <h2>EET 2.0 od 1. ledna 2027</h2>
+  <div class="note" style="background:white">
+    <ul class="plain">
+      <li>Každá platba se automaticky odešle Finanční správě, na účtence je potvrzovací kód (POK) a QR kód pro ověření.</li>
+      <li>Vypadne internet? Tržby se uloží a odešlou samy, appka upozorní na neodeslané tržby a lhůtu 48 hodin.</li>
+      <li>Storno účtenky přímo v aplikaci. Platba převodem na účet se do EET neeviduje.</li>
+      <li>Stačí zadat DIČ, číslo evidenční jednotky a nahrát pokladní certifikát z portálu MOJE daně.</li>
+      <li>Testovací režim (playground Finanční správy) si vyzkoušíte ještě před ostrým provozem.</li>
+      <li>S více zařízeními eviduje tržby jen hlavní pokladna, takže stačí jeden certifikát.</li>
+    </ul>
+  </div>
+
+  <h2>Co umí</h2>
+  <div class="grid">
+    <div class="card"><div class="ico">🪑</div><h3>Stoly a účty</h3><p>Stoly podle vašeho podniku, položky z menu jedním klepnutím, přesazení a rozdělení účtu.</p></div>
+    <div class="card"><div class="ico">🧾</div><h3>EET 2.0</h3><p>Platby se odešlou Finanční správě, na účtence je kód. Bez internetu tržby počkají a odešlou se samy.</p></div>
+    <div class="card"><div class="ico">📱</div><h3>Víc tabletů a mobilů</h3><p>Jeden tablet je hlavní pokladna, ostatní zařízení jsou číšníci. Všichni vidí stejné stoly a účty skoro hned, i bez internetu, stačí jedna Wi-Fi.</p></div>
+    <div class="card"><div class="ico">🍳</div><h3>Bony do kuchyně</h3><p>Tlačítkem „Odeslat do kuchyně“ se vytisknou jen nové položky, s poznámkou typu „bez cibule“. Když se něco ubere, vytiskne se storno. Pití může zůstat u baru.</p></div>
+    <div class="card"><div class="ico">🖨️</div><h3>Tisk</h3><p>Termotiskárny ESC/POS 58 i 80 mm přes Wi-Fi/LAN, Bluetooth nebo USB, i vestavěné tiskárny pokladen SUNMI.</p></div>
+    <div class="card"><div class="ico">📊</div><h3>Přehled tržeb</h3><p>Tržby za den, týden, měsíc nebo rok, doklady, storna a QR platba na účet. Večer pošlete vedoucímu přehled v PDF nebo ho vytiskněte na A4.</p></div>
+  </div>
+
+  <h2>Instalace</h2>
+  <ol class="steps">
+    <li>Napište si o aplikaci na <a href="mailto:vyvoj@dameappku.cz">vyvoj@dameappku.cz</a>, pošleme vám instalační soubor (APK).</li>
+    <li>Na tabletu nebo telefonu otevřete přílohu z e-mailu, případně ji stáhněte a otevřete ze Stažených souborů.</li>
+    <li>Android se zeptá, jestli povolíte instalaci z tohoto zdroje. Povolte ji pro prohlížeč nebo správce souborů.</li>
+    <li>Klepněte na <strong>Instalovat</strong>. Novější verzi nainstalujete stejně, data v aplikaci zůstanou.</li>
+  </ol>
+
+  <h2>Hlavní pokladna a číšníci</h2>
+  <ul class="plain">
+    <li>Na hlavním tabletu zvolte <em>Nastavení → Více zařízení → Hlavní pokladna</em>. Zobrazí se adresa a šestimístný kód.</li>
+    <li>Na mobilu číšníka zvolte <em>Číšník</em>. Hlavní pokladnu najde v síti sám, zadáte jen kód a jméno.</li>
+    <li>Doklady, EET i tisk vždy vyřizuje hlavní pokladna. Nechte ji na nabíječce.</li>
+    <li>Hlavnímu tabletu nastavte pevnou IP adresu (v routeru „rezervace adresy“ pro tablet), aby ho číšníci našli i po restartu routeru.</li>
+    <li>Vypadne číšníkovi Wi-Fi, třeba na zahrádce? Objednávky a bony do kuchyně se uloží do fronty a po návratu signálu se samy odešlou. Platit jde jen se spojením.</li>
+    <li>Všechna zařízení musí mít stejnou verzi aplikace.</li>
+  </ul>
+
+  <h2>Dobré vědět</h2>
+  <div class="note">
+    Verze pro Android je ve zkušebním provozu. Před ostrým provozem EET si ji vyzkoušejte v testovacím režimu, který je po instalaci zapnutý.
+    Data jsou uložená jen v zařízení (bez cloudu), proto si důležité doklady pravidelně exportujte.
+    Problémy a nápady pište na <a href="mailto:vyvoj@dameappku.cz">vyvoj@dameappku.cz</a>.
+  </div>
+  <p class="meta" style="margin-top:20px">Otisk podpisového certifikátu (SHA-256), podle kterého se dá ověřit pravost zaslaného souboru:<br>
+    <code>42:E3:CB:80:99:5F:1A:12:68:AC:3D:F0:87:B3:B8:BC:4E:57:D1:A1:5E:26:7A:D3:F5:D7:A2:09:80:35:F4:6A</code></p>
+</main>
+<footer>
+  © 2026 Martin Kučera · <a href="index.html">cisnik-pos.cz</a> · <a href="soukromi.html">Ochrana soukromí</a>
+</footer>
+</body>
+</html>
