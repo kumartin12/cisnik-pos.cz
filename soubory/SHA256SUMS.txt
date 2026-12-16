@@ -1,0 +1,2 @@
+cbde7a27bef807c418c3525308dedd42f669c75cd0f9e56a85fcf2b5749a6fc9  Cisnik-Setup-0.4.3.exe
+2aad0ca2bbb83498c5148ce6bc822f6ce6070dbfe7705d73eb33302875b9ac1f  Cisnik-0.4.3-windows-portable.zip

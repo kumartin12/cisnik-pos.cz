@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Číšník pro Windows – pokladna s EET 2.0 a mobilní číšníci | Číšník POS</title>
+<meta name="description" content="Pokladna pro kavárny, bistra a hospody na počítači s Windows. Stoly i prodej na pultu, bony do kuchyně a na bar, EET 2.0, tablety přes prohlížeč a číšníci s mobilem v aplikaci Číšník Lite. Zdarma po dobu testování.">
+<link rel="canonical" href="https://cisnik-pos.cz/windows.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Číšník POS">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:url" content="https://cisnik-pos.cz/windows.html">
+<meta property="og:title" content="Číšník pro Windows – pokladna s EET 2.0 a mobilní číšníci">
+<meta property="og:description" content="Pokladna pro kavárny, bistra a hospody na počítači s Windows. Tablety přes prohlížeč, číšníci s mobilem, bony do kuchyně, EET 2.0. Zdarma po dobu testování.">
+<meta property="og:image" content="https://cisnik-pos.cz/cisnik-windows-video.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E8620A">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Číšník pro Windows",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Pokladní systém",
+   "softwareVersion": "0.4.3",
+   "url": "https://cisnik-pos.cz/windows.html",
+   "downloadUrl": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.4.3.exe",
+   "image": "https://cisnik-pos.cz/cisnik-windows-video.jpg",
+   "description": "Pokladna pro kavárny, bistra a hospody na počítači s Windows. Stoly i prodej na pultu, bony do kuchyně a na bar, EET 2.0, tablety přes prohlížeč a číšníci s mobilem v aplikaci Číšník Lite. Zdarma po dobu testování.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CZK",
+    "description": "Zdarma po dobu testování"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Číšník pro Windows – ukázka pokladny",
+   "description": "Přihlášení PINem, plánek stolů, objednávka, bon do kuchyně a na bar, platba, uzávěrka směny a sklad podle receptur.",
+   "thumbnailUrl": [
+    "https://cisnik-pos.cz/cisnik-windows-video.jpg"
+   ],
+   "uploadDate": "2026-12-16",
+   "duration": "PT51S",
+   "contentUrl": "https://cisnik-pos.cz/cisnik-windows-video.mp4",
+   "inLanguage": "cs"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Číšník POS", "item": "https://cisnik-pos.cz/"},
+    {"@type": "ListItem", "position": 2, "name": "Windows", "item": "https://cisnik-pos.cz/windows.html"}
+   ]
+  }
+ ]
+}
+</script>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍺</text></svg>">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --orange: #E8620A; --orange-light: #FF7A1F; --orange-pale: #FFF4EC;
+    --cream: #FAFAF7; --dark: #1A1209; --text: #2D2018;
+    --text-light: #8C7060; --border: #E8DDD5;
+  }
+  body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; }
+  nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 48px; border-bottom: 1px solid var(--border); }
+  .nav-logo { font-family: 'Fraunces', serif; font-size: 1.4rem; font-weight: 700; color: var(--dark); text-decoration: none; }
+  .nav-logo span { color: var(--orange); }
+  nav .links { display: flex; gap: 24px; }
+  nav .links a { color: var(--text-light); text-decoration: none; font-size: 0.9rem; }
+  nav .links a:hover { color: var(--orange); }
+  main { max-width: 960px; margin: 0 auto; padding: 64px 32px 80px; }
+  .badge { display: inline-block; background: var(--orange-pale); border: 1px solid rgba(232,98,10,0.2); color: var(--orange); font-size: 0.8rem; font-weight: 500; padding: 6px 14px; border-radius: 100px; margin-bottom: 20px; }
+  h1 { font-family: 'Fraunces', serif; font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 900; line-height: 1.1; color: var(--dark); margin-bottom: 20px; }
+  h1 em { font-style: italic; color: var(--orange); }
+  .lead { font-size: 1.1rem; color: var(--text-light); max-width: 640px; font-weight: 300; margin-bottom: 32px; }
+  .lead strong { color: var(--dark); font-weight: 500; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; background: var(--dark); color: white; padding: 16px 28px; border-radius: 14px; text-decoration: none; font-weight: 500; transition: transform 0.2s, background 0.2s; }
+  .btn:hover { background: var(--orange); transform: translateY(-2px); }
+  .btn small { font-weight: 300; opacity: .75; }
+  .link { color: var(--text); font-weight: 500; text-decoration: none; border-bottom: 1.5px solid var(--orange); padding-bottom: 2px; }
+  .meta { color: var(--text-light); font-size: 0.85rem; margin-top: 14px; }
+  .meta a { color: inherit; }
+  h2 { font-family: 'Fraunces', serif; font-size: 1.8rem; font-weight: 800; color: var(--dark); margin: 72px 0 20px; scroll-margin-top: 20px; }
+  h2 + .sub { color: var(--text-light); margin: -8px 0 24px; max-width: 680px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: white; border: 1px solid var(--border); border-radius: 20px; padding: 26px; }
+  .card .ico { font-size: 1.8rem; margin-bottom: 10px; }
+  .card h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--dark); margin-bottom: 6px; }
+  .card p { color: var(--text-light); font-size: 0.9rem; font-weight: 300; }
+  ol.steps { counter-reset: s; list-style: none; display: grid; gap: 12px; }
+  ol.steps li { counter-increment: s; background: white; border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px 16px 64px; position: relative; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 20px; top: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--orange); color: white; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .note { background: var(--orange-pale); border: 1px solid rgba(232,98,10,0.2); border-radius: 16px; padding: 18px 22px; font-size: 0.95rem; }
+  ul.plain { padding-left: 20px; display: grid; gap: 6px; }
+  .video { margin: 48px 0 0; border-radius: 20px; overflow: hidden; border: 1px solid var(--border); background: #F5F0EA; }
+  .video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  @media (max-width: 700px) { .video { max-width: 420px; margin-left: auto; margin-right: auto; } .video video { aspect-ratio: 9 / 16; } }
+  code { font-size: 0.8rem; word-break: break-all; background: white; border: 1px solid var(--border); border-radius: 8px; padding: 2px 6px; }
+  /* jak to spolu funguje */
+  .hub { display: grid; grid-template-columns: 1fr auto 1fr; gap: 18px; align-items: center; }
+  .hub .pc { background: var(--dark); color: white; border-radius: 22px; padding: 26px; text-align: center; }
+  .hub .pc .ico { font-size: 2.4rem; }
+  .hub .pc h3 { font-family: 'Fraunces', serif; font-size: 1.25rem; margin: 6px 0 8px; }
+  .hub .pc ul { list-style: none; font-size: 0.85rem; opacity: .85; display: grid; gap: 3px; }
+  .hub .side { display: grid; gap: 14px; }
+  .hub .dev { background: white; border: 1px solid var(--border); border-radius: 18px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start; }
+  .hub .dev .ico { font-size: 1.6rem; line-height: 1.2; }
+  .hub .dev b { display: block; color: var(--dark); }
+  .hub .dev span { color: var(--text-light); font-size: 0.85rem; }
+  .hub .wire { color: var(--orange); font-size: 1.6rem; text-align: center; line-height: 1; }
+  .hub .wire small { display: block; font-size: 0.7rem; color: var(--text-light); margin-top: 4px; }
+  @media (max-width: 800px) { .hub { grid-template-columns: 1fr; } .hub .wire { transform: rotate(90deg); margin: -4px 0; } .hub .wire small { display: none; } }
+  /* snímky */
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+  .shots figure { background: white; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
+  .shots img { display: block; width: 100%; height: auto; }
+  .shots figcaption { padding: 10px 14px; font-size: 0.85rem; color: var(--text-light); }
+  @media (max-width: 700px) { .shots { grid-template-columns: 1fr; } }
+  .phone { display: grid; grid-template-columns: 1fr 220px; gap: 32px; align-items: start; }
+  .phone img { width: 100%; height: auto; border-radius: 26px; border: 6px solid var(--dark); box-shadow: 0 24px 48px -20px rgba(26,18,9,.45); }
+  @media (max-width: 700px) { .phone { grid-template-columns: 1fr; } .phone img { max-width: 220px; margin: 0 auto; display: block; } }
+  /* stažení */
+  .dl { display: grid; gap: 12px; }
+  .dl .row { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; }
+  .dl .row b { color: var(--dark); }
+  .dl .row span { color: var(--text-light); font-size: 0.85rem; display: block; }
+  .dl .row .btn { padding: 12px 22px; }
+  .dl .row .btn.ghost { background: white; color: var(--dark); border: 1.5px solid var(--dark); }
+  .dl .row .btn.ghost:hover { background: var(--orange); border-color: var(--orange); color: white; }
+  details { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px; }
+  details + details { margin-top: 10px; }
+  details summary { cursor: pointer; font-weight: 500; color: var(--dark); }
+  details p { margin-top: 10px; color: var(--text-light); font-size: 0.95rem; }
+  footer { border-top: 1px solid var(--border); padding: 32px 48px; color: var(--text-light); font-size: 0.85rem; text-align: center; }
+  footer a { color: var(--text-light); }
+  @media (max-width: 700px) { nav, footer { padding: 16px 20px; } nav .links { gap: 14px; } nav .links .hide-m { display: none; } main { padding: 40px 20px 60px; } }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">🍺 Číšník<span>POS</span></a>
+  <div class="links">
+    <a href="#jak" class="hide-m">Jak to funguje</a>
+    <a href="#cisnici">Mobilní číšníci</a>
+    <a href="#stahnout">Stáhnout</a>
+  </div>
+</nav>
+<main>
+  <div class="badge">💻 Windows 10 a 11 · EET 2.0 · zdarma po dobu testování</div>
+  <h1>Pokladna pro <em>Windows</em><br>a číšníci s mobilem</h1>
+  <p class="lead"><strong>Číšník pro Windows</strong> je pokladna pro kavárny, bistra a hospody. Hlavní pokladna běží na počítači u baru, tablety se k ní připojí přes prohlížeč a číšníci markují a platí u stolu z mobilu v aplikaci <strong>Číšník Lite</strong>. Bony jdou rovnou do kuchyně a na bar, tržby do EET&nbsp;2.0. Data zůstávají u vás v počítači.</p>
+  <div class="actions">
+    <a href="soubory/Cisnik-Setup-0.4.3.exe" class="btn" download>⬇️ Stáhnout pro Windows <small>· 12,1 MB</small></a>
+    <a href="#cisnici" class="link">Jak připojit mobily číšníků →</a>
+  </div>
+  <p class="meta">Verze 0.4.3 ze 14. 12. 2026 · Windows 10 a 11 · prvních 30 dní funguje hned, pak vám licenci zdarma pošleme e-mailem.</p>
+
+  <div class="video">
+    <video id="promo" controls playsinline preload="none" poster="cisnik-windows-video.jpg" aria-label="Ukázka Číšníka pro Windows (51 s)">
+      <source src="cisnik-windows-video.mp4" type="video/mp4">
+    </video>
+  </div>
+  <p class="meta">Ukázka programu, 51 sekund: přihlášení PINem, stoly, objednávka, bon do kuchyně, platba, uzávěrka a sklad.</p>
+  <script>
+    // Na mobilu verze na výšku.
+    if (matchMedia('(max-width: 700px)').matches) {
+      var v = document.getElementById('promo');
+      v.poster = 'cisnik-windows-video-mobil.jpg';
+      v.querySelector('source').src = 'cisnik-windows-video-mobil.mp4';
+      v.load();
+    }
+  </script>
+
+  <h2 id="jak">Jak to spolu funguje</h2>
+  <p class="sub">Jeden počítač je hlavní pokladna. Všechno ostatní se k němu připojí přes vaši Wi-Fi, internet k tomu není potřeba.</p>
+  <div class="hub">
+    <div class="side">
+      <div class="dev"><div class="ico">📱</div><div><b>Mobily číšníků</b><span>Android s aplikací Číšník Lite. Markování a placení přímo u stolu.</span></div></div>
+      <div class="dev"><div class="ico">📟</div><div><b>Tablety</b><span>Stačí prohlížeč. Na tabletu otevřete adresu pokladny a přidáte si ji na plochu.</span></div></div>
+    </div>
+    <div class="wire">⇄<small>Wi-Fi</small></div>
+    <div class="pc">
+      <div class="ico">💻</div>
+      <h3>Počítač s Číšníkem</h3>
+      <ul><li>stoly, účty a menu</li><li>EET 2.0 a účtenky</li><li>směny, uzávěrky, sklad</li><li>data a zálohy</li></ul>
+    </div>
+  </div>
+  <div class="hub" style="grid-template-columns:1fr; margin-top:14px">
+    <div class="dev" style="background:var(--orange-pale)"><div class="ico">🖨️</div><div><b>Tiskárny v kuchyni, na baru a u pokladny</b><span>Síťové termotiskárny připojené kabelem do routeru. Bony z mobilů i tabletů tiskne počítač, takže kuchař dostane papírek, ať objednávku zadal kdokoli.</span></div></div>
+  </div>
+
+  <div class="shots">
+    <figure><img src="win-stoly.webp" width="1280" height="720" loading="lazy" alt="Plánek stolů v Číšníkovi pro Windows: obsazené stoly s útratou a jménem číšníka"><figcaption>Plánek stolů: obsazené stoly s útratou a jménem číšníka, víc místností.</figcaption></figure>
+    <figure><img src="win-ucet.webp" width="1280" height="720" loading="lazy" alt="Účet stolu v Číšníkovi pro Windows s položkami a tlačítky Odeslat a Zaplatit"><figcaption>Účet stolu: položky z menu, Odeslat (bon do kuchyně a na bar), Zaplatit, Rozdělit, Přesunout.</figcaption></figure>
+  </div>
+
+  <h2>Co umí</h2>
+  <div class="grid">
+    <div class="card"><div class="ico">🪑</div><h3>Stoly i prodej na pultu</h3><p>Plánek stolů podle vašeho podniku, nebo rychlý prodej na pultu pro kavárnu a okénko. Přesunutí, sloučení a rozdělení účtu.</p></div>
+    <div class="card"><div class="ico">🍳</div><h3>Bony do kuchyně a na bar</h3><p>Každá kategorie má svou tiskárnu: jídla vyjedou v kuchyni, pití na baru. Rychlé poznámky jako „bez cibule“ nebo „s sebou“.</p></div>
+    <div class="card"><div class="ico">🧾</div><h3>EET 2.0</h3><p>Účtenky se odešlou Finanční správě, neodeslané tržby Číšník dopošle sám. Sazbu DPH vybere podle druhu zboží a podle toho, jestli jde o „zde“, nebo „s sebou“.</p></div>
+    <div class="card"><div class="ico">📱</div><h3>Mobilní číšníci</h3><p>Číšníci s Androidem markují a platí u stolu. Objednávky se hned objeví na pokladně a bony vytiskne kuchyně.</p></div>
+    <div class="card"><div class="ico">💳</div><h3>Placení</h3><p>Hotově, kartou nebo QR kódem, sleva a spropitné, kolik vrátit. Rozdělení účtu klepáním na položky.</p></div>
+    <div class="card"><div class="ico">📊</div><h3>Směny a uzávěrky</h3><p>Počáteční hotovost, výběry a vklady, spočítání kasy, manko nebo přebytek. Tržby podle plateb, obsluhy a DPH, přehled za období a CSV pro účetní.</p></div>
+    <div class="card"><div class="ico">☕</div><h3>Sklad podle receptur</h3><p>Káva, mléko a další suroviny se odepisují samy s každou objednávkou. Příjemky, odpisy a inventura.</p></div>
+    <div class="card"><div class="ico">🔐</div><h3>Obsluha s PINem</h3><p>Každý se přihlásí svým PINem. Storno odeslané položky potvrdí vedoucí, do Správy smí jen ten, kdo má oprávnění.</p></div>
+    <div class="card"><div class="ico">💾</div><h3>Zálohy a výpadky</h3><p>Denní zálohy a každou hodinu kopie na flashku nebo do OneDrive. Se spouštěním po zapnutí počítače Číšník po výpadku proudu naběhne sám a telefony i tablety se znovu připojí.</p></div>
+  </div>
+
+  <h2 id="cisnici">Mobilní číšníci s Androidem</h2>
+  <div class="phone">
+    <div>
+      <p class="sub" style="color:var(--text-light);margin-bottom:20px">Číšník chodí s mobilem mezi stoly, zapíše objednávku a hned ji pošle do kuchyně. Zaplatit jde také přímo u stolu. Na telefony číšníků stačí aplikace Číšník Lite a stejná Wi-Fi jako počítač.</p>
+      <ol class="steps">
+        <li>V Číšníkovi na počítači otevřete <strong>Správa → Telefony</strong> a zapněte telefony číšníků. Zobrazí se adresa počítače a šestimístný párovací kód.</li>
+        <li>Windows se zeptá na bránu firewall. Povolte <strong>soukromé sítě</strong>.</li>
+        <li>Do mobilu s Androidem nainstalujte <a href="android.html" style="color:var(--orange)">Číšník Lite</a>. Instalační soubor vám pošleme e-mailem.</li>
+        <li>Při prvním spuštění zvolte <strong>Číšník</strong> a zadejte adresu, kód a své jméno. Hotovo, mobil vidí stejné stoly jako pokladna.</li>
+      </ol>
+      <ul class="plain" style="margin-top:20px">
+        <li>Bony z mobilů tisknou tiskárny nastavené v Číšníkovi, účtenky eviduje do EET počítač. Stačí jeden certifikát.</li>
+        <li>Telefony číšníků licenci nepotřebují.</li>
+        <li>Počítači nastavte v routeru pevnou IP adresu, aby ho mobily našly i po restartu.</li>
+        <li>Počítač s Číšníkem musí běžet. Nejlépe ho nechte spouštět po zapnutí, to nabídne už instalace.</li>
+      </ul>
+    </div>
+    <img src="lite-telefon.webp" width="360" height="780" loading="lazy" alt="Účet stolu v aplikaci Číšník Lite na mobilu číšníka">
+  </div>
+
+  <h2 id="stahnout">Stáhnout a nainstalovat</h2>
+  <div class="dl">
+    <div class="row"><div><b>Instalace pro Windows 10 a 11</b><span>Cisnik-Setup-0.4.3.exe · 12,1 MB · ikony na ploše, spouštění po zapnutí počítače</span></div><a class="btn" href="soubory/Cisnik-Setup-0.4.3.exe" download>Stáhnout .exe</a></div>
+    <div class="row"><div><b>Bez instalace (přenosná verze)</b><span>Cisnik-0.4.3-windows-portable.zip · 15,1 MB · rozbalit a spustit, třeba z flashky</span></div><a class="btn ghost" href="soubory/Cisnik-0.4.3-windows-portable.zip" download>Stáhnout .zip</a></div>
+  </div>
+  <ol class="steps" style="margin-top:24px">
+    <li>Spusťte stažený soubor. Windows může ukázat „Systém Windows ochránil váš počítač“, protože program je nový. Klikněte na <strong>Další informace → Přesto spustit</strong>.</li>
+    <li>Na hlavní pokladně nechte zaškrtnuté <strong>Spouštět Číšníka po zapnutí počítače</strong>.</li>
+    <li>Při prvním spuštění vyplňte název podniku, své jméno a PIN vedoucího (6–8 číslic). Můžete nechat vložit ukázkové menu a stoly a později je upravit.</li>
+    <li>Ve Správě nastavte menu, stoly, tiskárny a obsluhu. Pro tablety zapněte <strong>Nastavení → Tablety a síť</strong>, pro mobily <strong>Telefony</strong>.</li>
+  </ol>
+  <p class="meta">Novou verzi nainstalujete přes starou, data zůstanou. Číšník sám upozorní, když vyjde nová verze.<br>
+    Kontrolní součty SHA-256: <code>cbde7a27bef807c418c3525308dedd42f669c75cd0f9e56a85fcf2b5749a6fc9</code> (exe), <code>2aad0ca2bbb83498c5148ce6bc822f6ce6070dbfe7705d73eb33302875b9ac1f</code> (zip)</p>
+
+  <h2>Co budete potřebovat</h2>
+  <ul class="plain">
+    <li>Počítač s Windows 10 nebo 11 (stačí i starší a levný), ideálně s dotykovým monitorem. Číšník umí běžet přes celou obrazovku.</li>
+    <li>Síťovou termotiskárnu ESC/POS (Epson TM-T20, Star, Bixolon, „POS-80“…) připojenou kabelem do routeru. Do kuchyně a na bar může být každá zvlášť.</li>
+    <li>Wi-Fi router, pokud chcete tablety nebo mobily číšníků.</li>
+    <li>Pro EET pokladní certifikát z portálu MOJE daně. <a href="eet-2-0-pro-hospody.html" style="color:var(--orange)">Jak na to krok za krokem</a></li>
+  </ul>
+
+  <h2>Časté otázky</h2>
+  <details><summary>Kolik to stojí?</summary><p>Číšník pro Windows je ve zkušebním provozu a po dobu testování je zdarma. Prvních 30 dní funguje hned po instalaci, potom vám licenci zdarma pošleme e-mailem. Napište na <a href="mailto:vyvoj@dameappku.cz?subject=Licence%20%C4%8C%C3%AD%C5%A1n%C3%ADk%20pro%20Windows&amp;body=Dobr%C3%BD%20den%2C%0A%0Apros%C3%ADm%20o%20licenci%20pro%20%C4%8C%C3%AD%C5%A1n%C3%ADka%20pro%20Windows.%0A%0An%C3%A1zev%20podniku%3A%20%0ADI%C4%8C%3A%20%0A" style="color:var(--orange)">vyvoj@dameappku.cz</a> název podniku a DIČ.</p></details>
+  <details><summary>Co když licence vyprší uprostřed provozu?</summary><p>Rozpracované účty jde dál odeslat do kuchyně a zaplatit, takže konec licence o půlnoci nezastaví otevřený podnik. Účtenky, uzávěrky a export fungují i potom, jen nejde začít nový prodej.</p></details>
+  <details><summary>Platí licence i pro Číšník Lite na Androidu?</summary><p>Ano. Licence je vázaná na DIČ podniku a platí pro Číšníka pro Windows i pro Číšník Lite na tabletu jako hlavní pokladnu. Mobily číšníků připojené k počítači licenci nepotřebují.</p></details>
+  <details><summary>Kde jsou moje data?</summary><p>Jen ve vašem počítači, bez cloudu. Číšník dělá denní zálohy a každou hodinu může ukládat kopii na flashku nebo do složky OneDrive, Google Disku či Dropboxu. Zálohu obnovíte ve Správě, třeba i na novém počítači.</p></details>
+  <details><summary>Musí být počítač připojený k internetu?</summary><p>Pro práci obsluhy, tablety, mobily a tisk ne, vše jde přes vaši místní síť. Internet je potřeba pro odesílání do EET. Když vypadne, tržby se uloží a Číšník je dopošle sám.</p></details>
+  <details><summary>Mám iPhone nebo iPad. Půjde to?</summary><p>Pro iPhone a iPad je samostatná aplikace <a href="index.html" style="color:var(--orange)">Číšník POS z App Store</a>. Tablet nebo iPad se k Číšníkovi pro Windows připojí také přes prohlížeč. Mobilní číšníci s vlastní aplikací jsou zatím jen pro Android.</p></details>
+
+  <div class="note" style="margin-top:48px">
+    Číšník pro Windows je ve zkušebním provozu. Před ostrým provozem EET si ho vyzkoušejte v testovacím režimu Finanční správy.
+    Problémy a nápady pište na <a href="mailto:vyvoj@dameappku.cz">vyvoj@dameappku.cz</a>, podle vašich připomínek vznikají další verze.
+  </div>
+</main>
+<footer>
+  © 2026 Martin Kučera · <a href="index.html">cisnik-pos.cz</a> · <a href="android.html">Android</a> · <a href="eet-2-0-pro-hospody.html">EET 2.0 pro hospody</a> · <a href="soukromi.html">Ochrana soukromí</a><br>
+  Faktury, sklad a zakázky: <a href="https://mojefirmicka.cz/">Firmička</a>
+</footer>
+</body>
+</html>
