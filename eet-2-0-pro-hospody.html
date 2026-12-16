@@ -158,19 +158,23 @@
   @media (max-width: 700px) { nav, footer { padding: 16px 20px; } main { padding: 40px 20px 60px; } }
   .prose p { margin-bottom: 14px; }
   .prose a, ol.steps a, .faq a { color: var(--orange); }
-  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-  .two .card a.btn { margin-top: 16px; padding: 12px 20px; font-size: 0.95rem; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .two .card { display: flex; flex-direction: column; } .two .card p { flex: 1; }
+  .two .card a.btn { align-self: flex-start; margin-top: 16px; padding: 12px 20px; font-size: 0.95rem; }
   .faq details { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px; margin-bottom: 10px; }
   .faq summary { cursor: pointer; font-weight: 500; color: var(--dark); }
   .faq details p { margin-top: 10px; color: var(--text); font-size: 0.95rem; }
   .crumbs { font-size: 0.85rem; color: var(--text-light); margin-bottom: 18px; }
   .crumbs a { color: var(--text-light); }
+
+  nav .nav-logo { white-space: nowrap; flex: none; }
+  @media (max-width: 600px) { nav { flex-wrap: wrap; row-gap: 6px; padding: 14px 20px !important; } nav > span { justify-content: flex-start !important; gap: 4px 16px !important; } }
 </style>
 </head>
 <body>
 <nav>
   <a href="index.html" class="nav-logo">🍺 Číšník<span>POS</span></a>
-  <a href="index.html" class="back">← Pokladna Číšník POS</a>
+  <span style="display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end"><a href="index.html" class="back">← Pokladna Číšník POS</a><a href="https://mojefirmicka.cz/" class="back">Firmička – faktury a sklad ↗</a></span>
 </nav>
 <main>
   <div class="crumbs"><a href="index.html">Číšník POS</a> › EET 2.0 pro hospody</div>
@@ -209,15 +213,16 @@
 
   <h2>EET 2.0 s Číšníkem POS</h2>
   <div class="two">
-    <div class="card"><div class="ico">📱</div><h3>iPhone a iPad</h3><p>Stoly, objednávky, rozdělení účtu, tisk do kuchyně a EET 2.0. Při výpadku internetu se tržby uloží a odešlou samy, appka hlídá lhůtu 48 hodin. 14 dní zdarma, pak 149 Kč měsíčně nebo 1 490 Kč ročně.</p><a class="btn" href="https://apps.apple.com/cz/app/cisnik-pos/id6760232222?l=cs">Stáhnout z App Store</a></div>
+    <div class="card"><div class="ico">📱</div><h3>iPhone a iPad</h3><p>Stoly, objednávky, rozdělení účtu, tisk do kuchyně a EET 2.0. Při výpadku internetu se tržby uloží a odešlou samy, appka hlídá lhůtu 48 hodin. 14 dní na vyzkoušení.</p><a class="btn" href="https://apps.apple.com/cz/app/cisnik-pos/id6760232222?l=cs">Stáhnout z App Store</a></div>
     <div class="card"><div class="ico">🤖</div><h3>Android – Číšník Lite</h3><p>Tablet jako hlavní pokladna a číšníci s mobilem v jedné Wi-Fi, bony do kuchyně, přehled tržeb v PDF a EET 2.0 s testovacím režimem. Zdarma po dobu testování.</p><a class="btn" href="android.html">Verze pro Android</a></div>
+    <div class="card"><div class="ico">💻</div><h3>Windows – Číšník pro Windows</h3><p>Hlavní pokladna na počítači u baru, číšníci markují z mobilu v Číšníku Lite, bony do kuchyně i na bar, sklad podle receptur a EET 2.0. Zdarma po dobu testování.</p><a class="btn" href="windows.html">Verze pro Windows</a></div>
   </div>
 
   <h2>Časté otázky</h2>
   <div class="faq"><details open><summary>Od kdy platí EET 2.0?</summary><p>Od 1. ledna 2027 podle zákona č. 180/2026 Sb. Aktuální informace zveřejňuje Finanční správa na eet.gov.cz.</p></details><details><summary>Které platby v hospodě musím evidovat?</summary><p>Každou platbu přijatou na místě: hotově, kartou, QR kódem nebo telefonem, stravenkami a poukázkami. Platba převodem na účet na dálku, třeba zaplacená faktura za firemní akci, se neeviduje.</p></details><details><summary>Musím hostovi tisknout účtenku?</summary><p>Podle nové úpravy ne. Tisknout ji ale můžete a potvrzovací kód na ní bude.</p></details><details><summary>Co když vypadne internet?</summary><p>Obsluhujete a kasírujete dál. Tržba se uloží a je potřeba ji odeslat dodatečně, nejpozději do 48 hodin. Číšník POS to udělá sám, jakmile je spojení zpět.</p></details><details><summary>Jak dlouho trvá vyřízení v MOJE daně?</summary><p>Když nemáte aktivní Daňovou informační schránku (DIS+), aktivace podle Finanční správy trvá obvykle do 48 hodin, někdy až 5 pracovních dnů. Nenechávejte ji na poslední chvíli.</p></details><details><summary>Potřebuji kvůli EET novou pokladnu?</summary><p>Ne. Číšník POS běží na iPhonu, iPadu nebo na tabletu či telefonu s Androidem, který už nejspíš máte. Tiskárna účtenek je volitelná.</p></details></div>
 </main>
 <footer>
-  © 2026 Martin Kučera · <a href="index.html">cisnik-pos.cz</a> · <a href="android.html">Android</a> · <a href="soukromi.html">Ochrana soukromí</a><br>
+  © 2026 Číšník POS · <a href="index.html">cisnik-pos.cz</a> · <a href="android.html">Android</a> · <a href="soukromi.html">Ochrana soukromí</a><br>
   Faktury, sklad a zakázky: <a href="https://mojefirmicka.cz/">Firmička</a>
 </footer>
 </body>

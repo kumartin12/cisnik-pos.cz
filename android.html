@@ -111,12 +111,15 @@
   footer { border-top: 1px solid var(--border); padding: 32px 48px; color: var(--text-light); font-size: 0.85rem; text-align: center; }
   footer a { color: var(--text-light); }
   @media (max-width: 700px) { nav, footer { padding: 16px 20px; } main { padding: 40px 20px 60px; } }
+
+  nav .nav-logo { white-space: nowrap; flex: none; }
+  @media (max-width: 600px) { nav { flex-wrap: wrap; row-gap: 6px; padding: 14px 20px !important; } nav > span { justify-content: flex-start !important; gap: 4px 16px !important; } }
 </style>
 </head>
 <body>
 <nav>
   <a href="index.html" class="nav-logo">🍺 Číšník<span>POS</span></a>
-  <a href="index.html" class="back">← Verze pro iPhone a iPad</a>
+  <span style="display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end"><a href="index.html" class="back">← Verze pro iPhone a iPad</a><a href="https://mojefirmicka.cz/" class="back">Firmička – faktury a sklad ↗</a></span>
 </nav>
 <main>
   <div class="badge">🧾 Podpora EET 2.0 · Android · zdarma po dobu testování</div>
@@ -193,7 +196,7 @@
     <code>42:E3:CB:80:99:5F:1A:12:68:AC:3D:F0:87:B3:B8:BC:4E:57:D1:A1:5E:26:7A:D3:F5:D7:A2:09:80:35:F4:6A</code></p>
 </main>
 <footer>
-  © 2026 Martin Kučera · <a href="index.html">cisnik-pos.cz</a> · <a href="windows.html">Windows</a> · <a href="soukromi.html">Ochrana soukromí</a><br>
+  © 2026 Číšník POS · <a href="index.html">cisnik-pos.cz</a> · <a href="windows.html">Windows</a> · <a href="soukromi.html">Ochrana soukromí</a><br>
   Faktury, sklad a zakázky: <a href="https://mojefirmicka.cz/">Firmička</a>
 </footer>
 </body>
