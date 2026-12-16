@@ -318,6 +318,50 @@
   </div>
 </section>
 
+<!-- KTERÝ ČÍŠNÍK -->
+<style>
+  .which { padding: 72px 48px 8px; max-width: 1200px; margin: 0 auto; scroll-margin-top: 70px; }
+  .which-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; }
+  .which-card { background: white; border: 1px solid var(--border); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+  .which-card .ico { font-size: 2rem; }
+  .which-card h3 { font-family: 'Fraunces', serif; font-size: 1.25rem; color: var(--dark); }
+  .which-card .for { color: var(--orange); font-weight: 600; font-size: 0.85rem; }
+  .which-card ul { list-style: none; display: grid; gap: 6px; color: var(--text-light); font-size: 0.9rem; font-weight: 300; }
+  .which-card li::before { content: "✓ "; color: var(--orange); font-weight: 600; }
+  .which-card a { margin-top: auto; padding-top: 10px; color: var(--dark); font-weight: 500; text-decoration: none; }
+  .which-card a span { border-bottom: 1.5px solid var(--orange); padding-bottom: 2px; }
+  .which-card.hl { border: 2px solid var(--orange); }
+  @media (max-width: 900px) { .which { padding: 56px 20px 8px; } .which-grid { grid-template-columns: 1fr; } }
+</style>
+<section class="which" id="verze">
+  <div class="section-label">Tři verze</div>
+  <h2 class="section-title">Který Číšník je pro vás?</h2>
+  <p class="section-sub">Stejná myšlenka, jiné zařízení. Vyberte podle toho, co máte v podniku.</p>
+  <div class="which-grid">
+    <div class="which-card">
+      <div class="ico">📱</div>
+      <h3>iPhone a iPad</h3>
+      <div class="for">Číšník POS z App Store</div>
+      <ul><li>Pokladna v telefonu nebo tabletu Apple</li><li>Synchronizace mezi zařízeními přes váš iCloud</li><li>Tisk na síťovou tiskárnu, EET 2.0</li></ul>
+      <a href="https://apps.apple.com/cz/app/cisnik-pos/id6760232222?l=cs" target="_blank"><span>Stáhnout z App Store →</span></a>
+    </div>
+    <div class="which-card hl">
+      <div class="ico">🤖</div>
+      <h3>Android – bez počítače</h3>
+      <div class="for">Číšník Lite</div>
+      <ul><li>Jeden tablet je hlavní pokladna, další tablety a mobily jsou číšníci</li><li>Všichni vidí stejné stoly a účty, stačí jedna Wi-Fi, internet není potřeba</li><li>Bony do kuchyně, EET 2.0, tisk i přes Bluetooth</li></ul>
+      <a href="android.html"><span>Číšník Lite pro Android →</span></a>
+    </div>
+    <div class="which-card">
+      <div class="ico">💻</div>
+      <h3>Windows</h3>
+      <div class="for">Číšník pro Windows</div>
+      <ul><li>Hlavní pokladna na počítači u baru</li><li>Tablety přes prohlížeč, číšníci s mobilem v Číšníku Lite</li><li>Směny, uzávěrky, sklad podle receptur</li></ul>
+      <a href="windows.html"><span>Číšník pro Windows →</span></a>
+    </div>
+  </div>
+</section>
+
 <section class="eet-hero" id="eet">
   <div class="eet-hero-inner">
     <div>
