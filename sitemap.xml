@@ -2,12 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://cisnik-pos.cz/</loc><lastmod>2026-12-19</lastmod></url>
   <url>
-    <loc>https://cisnik-pos.cz/android.html</loc><lastmod>2026-12-16</lastmod>
+    <loc>https://cisnik-pos.cz/android.html</loc><lastmod>2026-12-19</lastmod>
     <video:video>
       <video:thumbnail_loc>https://cisnik-pos.cz/cisnik-lite-video.jpg</video:thumbnail_loc>
       <video:title>Číšník Lite – ukázka pokladny pro Android</video:title>
       <video:description>Stoly, objednávka, poznámka pro kuchyň, bon do kuchyně, platba a účtenka s EET 2.0.</video:description>
       <video:content_loc>https://cisnik-pos.cz/cisnik-lite-video.mp4</video:content_loc>
+      <video:duration>42</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://cisnik-pos.cz/cisnik-lite-qr-video.jpg</video:thumbnail_loc>
+      <video:title>Číšník Lite – QR objednávky ze stolu</video:title>
+      <video:description>Host naskenuje QR kód na stole, objedná si z mobilu, obsluha objednávku přijme a bon vyjede do kuchyně.</video:description>
+      <video:content_loc>https://cisnik-pos.cz/cisnik-lite-qr-video.mp4</video:content_loc>
       <video:duration>42</video:duration>
     </video:video>
   </url>

@@ -50,6 +50,18 @@
    "inLanguage": "cs"
   },
   {
+   "@type": "VideoObject",
+   "name": "Číšník Lite – QR objednávky ze stolu",
+   "description": "Host naskenuje QR kód na stole, objedná si z mobilu, obsluha objednávku přijme a bon vyjede do kuchyně. Zavolat obsluhu a Chci platit.",
+   "thumbnailUrl": [
+    "https://cisnik-pos.cz/cisnik-lite-qr-video.jpg"
+   ],
+   "uploadDate": "2026-12-19",
+   "duration": "PT42S",
+   "contentUrl": "https://cisnik-pos.cz/cisnik-lite-qr-video.mp4",
+   "inLanguage": "cs"
+  },
+  {
    "@type": "BreadcrumbList",
    "itemListElement": [
     {
@@ -147,7 +159,7 @@
   <h2>EET 2.0 od 1. ledna 2027</h2>
   <div class="note" style="background:white">
     <ul class="plain">
-      <li>Každá platba se automaticky odešle Finanční správě, na účtence je potvrzovací kód (POK) a QR kód pro ověření.</li>
+      <li>Každá platba se automaticky odešle Finanční správě, na účtence je potvrzovací kód (POK).</li>
       <li>Vypadne internet? Tržby se uloží a odešlou samy, appka upozorní na neodeslané tržby a lhůtu 48 hodin.</li>
       <li>Storno účtenky přímo v aplikaci. Platba převodem na účet se do EET neeviduje.</li>
       <li>Stačí zadat DIČ, číslo evidenční jednotky a nahrát pokladní certifikát z portálu MOJE daně.</li>
@@ -164,8 +176,25 @@
     <div class="card"><div class="ico">📱</div><h3>Víc tabletů a mobilů</h3><p>Jeden tablet je hlavní pokladna, ostatní zařízení jsou číšníci. Všichni vidí stejné stoly a účty skoro hned, i bez internetu, stačí jedna Wi-Fi.</p></div>
     <div class="card"><div class="ico">🍳</div><h3>Bony do kuchyně</h3><p>Tlačítkem „Odeslat do kuchyně“ se vytisknou jen nové položky, s poznámkou typu „bez cibule“. Když se něco ubere, vytiskne se storno. Pití může zůstat u baru.</p></div>
     <div class="card"><div class="ico">🖨️</div><h3>Tisk</h3><p>Termotiskárny ESC/POS 58 i 80 mm přes Wi-Fi/LAN, Bluetooth nebo USB, i vestavěné tiskárny pokladen SUNMI.</p></div>
-    <div class="card"><div class="ico">📊</div><h3>Přehled tržeb</h3><p>Tržby za den, týden, měsíc nebo rok, doklady, storna a QR platba na účet. Večer pošlete vedoucímu přehled v PDF nebo ho vytiskněte na A4.</p></div>
+    <div class="card"><div class="ico">📊</div><h3>Přehled tržeb</h3><p>Tržby za den, týden, měsíc nebo libovolné období, doklady, storna a QR platba na účet. Přehled v PDF nebo na A4 a export pro účetní do POHODY a Money S3.</p></div>
+    <div class="card"><div class="ico">📲</div><h3>QR objednávky ze stolu</h3><p>Host naskenuje kód na stole a objedná si z mobilu, zavolá obsluhu nebo dá vědět, že chce platit. Na pokladně vyskočí lišta a pípne, po přijetí vyjede bon. Kódy stolů vytisknete na A4.</p></div>
   </div>
+
+  <h2>Host si objedná sám, QR kódem ze stolu</h2>
+  <div class="video">
+    <video id="qrvid" controls playsinline preload="none" poster="cisnik-lite-qr-video.jpg" aria-label="Ukázka QR objednávek ze stolu (42 s)">
+      <source src="cisnik-lite-qr-video.mp4" type="video/mp4">
+    </video>
+  </div>
+  <p class="meta">Objednávka nikdy nevyjede sama, vždy ji potvrdí obsluha. Funguje ve Wi‑Fi vašeho podniku, hosté nic neinstalují.</p>
+  <script>
+    if (matchMedia('(max-width: 700px)').matches) {
+      var qv = document.getElementById('qrvid');
+      qv.poster = 'cisnik-lite-qr-video-mobil.jpg';
+      qv.querySelector('source').src = 'cisnik-lite-qr-video-mobil.mp4';
+      qv.load();
+    }
+  </script>
 
   <h2>Instalace</h2>
   <ol class="steps">
