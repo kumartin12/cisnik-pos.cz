@@ -265,6 +265,38 @@
   .bsmall .meta { border-top: 1px solid #F1F5F9; padding-top: 10px; font-size: .74rem; color: var(--mute); font-weight: 600; }
   .num { color: var(--or); }
 
+  /* QR objednávky */
+  .qrs { padding: 88px 0; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, #FFF7ED 0%, var(--bg) 100%); }
+  .qr-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 56px; align-items: center; }
+  .qr-badge { display: inline-flex; gap: 8px; align-items: center; background: var(--navy); color: #fff; font-size: .74rem; font-weight: 700; border-radius: 100px; padding: 5px 12px; }
+  .qr-badge b { color: var(--or-l); }
+  .qr-steps { list-style: none; counter-reset: q; margin-top: 28px; display: grid; gap: 16px; }
+  .qr-steps li { counter-increment: q; display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; }
+  .qr-steps li::before { content: counter(q); width: 40px; height: 40px; border-radius: 12px; background: var(--or); color: #fff; font-weight: 800; display: grid; place-items: center; }
+  .qr-steps b { display: block; font-size: 1rem; }
+  .qr-steps span { color: var(--mute); font-size: .9rem; }
+  .qr-plus { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+  .qr-plus span { background: #fff; border: 1px solid var(--line); border-radius: 100px; padding: 6px 12px; font-size: .78rem; font-weight: 600; color: var(--ink2); }
+  .qr-cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 28px; }
+  .qr-cta small { color: var(--mute); font-size: .8rem; }
+  .qr-vis { position: relative; display: flex; justify-content: center; padding: 10px 0 10px 60px; }
+  .qr-card { position: absolute; left: 0; bottom: 34px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 12px 8px; box-shadow: 0 16px 40px rgba(15,23,42,.14); text-align: center; transform: rotate(-5deg); z-index: 2; }
+  .qr-card svg { display: block; width: 104px; height: 104px; }
+  .qr-card b { display: block; font-size: .78rem; margin-top: 4px; }
+  .qr-phone { width: 270px; background: var(--navy); border-radius: 36px; padding: 12px; box-shadow: 0 30px 60px rgba(15,23,42,.25); }
+  .qr-scr { background: #fff; border-radius: 26px; overflow: hidden; font-size: .78rem; }
+  .qr-top { background: var(--or); color: #fff; padding: 16px 16px 12px; }
+  .qr-top b { display: block; font-size: 1rem; } .qr-top small { opacity: .85; }
+  .qr-cat { display: flex; gap: 6px; padding: 10px 12px 4px; } .qr-cat span { border: 1px solid var(--line); border-radius: 100px; padding: 3px 10px; font-weight: 600; color: var(--ink2); } .qr-cat span.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .qr-item { display: flex; justify-content: space-between; align-items: center; padding: 9px 14px; border-bottom: 1px solid #F1F5F9; }
+  .qr-item i { font-style: normal; color: var(--mute); } .qr-item em { font-style: normal; width: 26px; height: 26px; border-radius: 8px; background: #FFF7ED; color: var(--or); font-weight: 800; display: grid; place-items: center; }
+  .qr-item em.n { background: var(--or); color: #fff; }
+  .qr-bot { padding: 12px; display: grid; gap: 8px; }
+  .qr-bot div { background: var(--or); color: #fff; border-radius: 12px; text-align: center; padding: 10px; font-weight: 700; }
+  .qr-bot p { display: flex; gap: 6px; } .qr-bot p span { flex: 1; border: 1px solid var(--line); border-radius: 10px; text-align: center; padding: 7px 4px; font-weight: 600; color: var(--ink2); }
+  .qr-ping { position: absolute; right: -6px; top: 40px; background: #fff; border-radius: 12px; padding: 10px 12px; box-shadow: 0 14px 34px rgba(15,23,42,.16); font-size: .78rem; font-weight: 700; z-index: 2; }
+  .qr-ping small { display: block; color: var(--mute); font-weight: 500; }
+
   /* Dotazy + kontakt */
   .faqk { padding: 88px 0; border-bottom: 1px solid var(--line); }
   .faq-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
@@ -303,6 +335,7 @@
     .facts div:nth-child(3) { border-left: 0; } .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
     .vgrid { grid-template-columns: 1fr; max-width: 560px; }
     .bento { grid-template-columns: 1fr; } .bsmall { grid-template-columns: 1fr 1fr; }
+    .qr-grid { grid-template-columns: 1fr; gap: 40px; }
     .bwide img { height: 240px; }
   }
   @media (max-width: 640px) {
@@ -317,7 +350,8 @@
     .tables { grid-template-columns: 1fr 1fr; } .menu { grid-template-columns: 1fr; } .stabs { grid-template-columns: 1fr; }
     .note { flex-direction: column; }
     .bsmall { grid-template-columns: 1fr; } .team > div { padding: 26px; }
-    .demo, .eet, .verze, .funkce, .faqk { padding: 64px 0; }
+    .demo, .eet, .verze, .funkce, .faqk, .qrs { padding: 64px 0; }
+    .qr-vis { padding-left: 40px; } .qr-phone { width: 240px; } .qr-bot div { font-size: .72rem; white-space: nowrap; } .qr-card svg { width: 84px; height: 84px; } .qr-ping { right: -2px; }
     .count .r { border-left: 0; padding-left: 0; }
     .hero-photo .cap span:last-child { display: none; }
   }
@@ -335,6 +369,7 @@
       <li><a href="#eet">EET 2.0</a></li>
       <li><a href="#verze">Verze</a></li>
       <li><a href="#funkce">Funkce</a></li>
+      <li><a href="#qr">QR objednávky</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
       <li><a href="https://mojefirmicka.cz/" class="firm-top">Firmička ↗</a></li>
     </ul>
@@ -598,6 +633,37 @@
         <article><div><h3><span>05.</span> Uzávěrka a přehled tržeb</h3><p>Na konci směny přehled tržeb v hotovosti i kartou, za den, týden nebo libovolné období.</p></div><div class="meta">Podklady pro účetní</div></article>
         <article><div><h3><span>06.</span> Vlastní menu</h3><p>Nejprodávanější položky si dáte do oblíbených. K objednávce přidáte poznámku pro kuchyni.</p></div><div class="meta">Ceny a kategorie upravíte kdykoli</div></article>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- QR OBJEDNÁVKY -->
+<section class="qrs" id="qr">
+  <div class="wrap qr-grid">
+    <div>
+      <span class="qr-badge">Novinka · <b>Číšník pro Windows</b></span>
+      <h2 class="h2" style="margin-top:14px">Host si objedná sám. QR kódem přímo ze stolu.</h2>
+      <p class="lead">Žádná aplikace ani registrace. Host naskenuje kód na stole, v mobilu si vybere z vašeho menu a objednávku pošle. Vy máte přehled a nic nejde do kuchyně bez vás.</p>
+      <ol class="qr-steps">
+        <li><div><b>Host naskenuje QR kód na stole</b><span>Kódy pro všechny stoly vytisknete jedním tlačítkem.</span></div></li>
+        <li><div><b>Vybere jídlo a pití, připíše poznámku</b><span>Menu a ceny jsou stejné jako na pokladně.</span></div></li>
+        <li><div><b>Obsluha objednávku přijme</b><span>Stůl na plánku blikne 📱. Po přijetí vyjede bon v kuchyni a na baru, položky jsou rovnou na účtu.</span></div></li>
+      </ol>
+      <div class="qr-plus"><span>🙋 Zavolat obsluhu</span><span>💳 Chci platit</span><span>🔒 Jen ve vaší Wi‑Fi</span><span>🛡️ Ochrana proti zneužití</span></div>
+      <div class="qr-cta"><a href="windows.html" class="btn btn-or">Číšník pro Windows →</a><small>Zatím ve verzi pro Windows.</small></div>
+    </div>
+    <div class="qr-vis" aria-hidden="true">
+      <div class="qr-card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" width="120" height="120" role="img" aria-label="Ukázkový QR kód stolu" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="M4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM7,4h1v1h-1zM8,4h1v1h-1zM9,4h1v1h-1zM10,4h1v1h-1zM12,4h1v1h-1zM15,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM29,4h1v1h-1zM30,4h1v1h-1zM31,4h1v1h-1zM32,4h1v1h-1zM4,5h1v1h-1zM10,5h1v1h-1zM13,5h1v1h-1zM16,5h1v1h-1zM20,5h1v1h-1zM21,5h1v1h-1zM23,5h1v1h-1zM26,5h1v1h-1zM32,5h1v1h-1zM4,6h1v1h-1zM6,6h1v1h-1zM7,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM14,6h1v1h-1zM15,6h1v1h-1zM17,6h1v1h-1zM19,6h1v1h-1zM20,6h1v1h-1zM21,6h1v1h-1zM22,6h1v1h-1zM23,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM28,6h1v1h-1zM29,6h1v1h-1zM30,6h1v1h-1zM32,6h1v1h-1zM4,7h1v1h-1zM6,7h1v1h-1zM7,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM12,7h1v1h-1zM18,7h1v1h-1zM19,7h1v1h-1zM20,7h1v1h-1zM22,7h1v1h-1zM23,7h1v1h-1zM26,7h1v1h-1zM28,7h1v1h-1zM29,7h1v1h-1zM30,7h1v1h-1zM32,7h1v1h-1zM4,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM21,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM26,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM32,8h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM24,9h1v1h-1zM26,9h1v1h-1zM32,9h1v1h-1zM4,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM12,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM24,10h1v1h-1zM26,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM29,10h1v1h-1zM30,10h1v1h-1zM31,10h1v1h-1zM32,10h1v1h-1zM12,11h1v1h-1zM13,11h1v1h-1zM15,11h1v1h-1zM18,11h1v1h-1zM21,11h1v1h-1zM22,11h1v1h-1zM23,11h1v1h-1zM4,12h1v1h-1zM8,12h1v1h-1zM10,12h1v1h-1zM11,12h1v1h-1zM12,12h1v1h-1zM14,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM18,12h1v1h-1zM19,12h1v1h-1zM21,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM27,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM32,12h1v1h-1zM4,13h1v1h-1zM5,13h1v1h-1zM6,13h1v1h-1zM7,13h1v1h-1zM9,13h1v1h-1zM14,13h1v1h-1zM16,13h1v1h-1zM21,13h1v1h-1zM22,13h1v1h-1zM26,13h1v1h-1zM27,13h1v1h-1zM28,13h1v1h-1zM29,13h1v1h-1zM30,13h1v1h-1zM31,13h1v1h-1zM32,13h1v1h-1zM4,14h1v1h-1zM6,14h1v1h-1zM8,14h1v1h-1zM10,14h1v1h-1zM12,14h1v1h-1zM14,14h1v1h-1zM16,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM22,14h1v1h-1zM24,14h1v1h-1zM25,14h1v1h-1zM27,14h1v1h-1zM28,14h1v1h-1zM32,14h1v1h-1zM4,15h1v1h-1zM7,15h1v1h-1zM8,15h1v1h-1zM9,15h1v1h-1zM12,15h1v1h-1zM14,15h1v1h-1zM17,15h1v1h-1zM19,15h1v1h-1zM21,15h1v1h-1zM23,15h1v1h-1zM26,15h1v1h-1zM28,15h1v1h-1zM29,15h1v1h-1zM31,15h1v1h-1zM32,15h1v1h-1zM6,16h1v1h-1zM10,16h1v1h-1zM11,16h1v1h-1zM12,16h1v1h-1zM13,16h1v1h-1zM17,16h1v1h-1zM19,16h1v1h-1zM21,16h1v1h-1zM23,16h1v1h-1zM24,16h1v1h-1zM25,16h1v1h-1zM31,16h1v1h-1zM6,17h1v1h-1zM7,17h1v1h-1zM8,17h1v1h-1zM9,17h1v1h-1zM12,17h1v1h-1zM13,17h1v1h-1zM16,17h1v1h-1zM17,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM20,17h1v1h-1zM22,17h1v1h-1zM26,17h1v1h-1zM27,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM30,17h1v1h-1zM31,17h1v1h-1zM32,17h1v1h-1zM5,18h1v1h-1zM6,18h1v1h-1zM7,18h1v1h-1zM10,18h1v1h-1zM11,18h1v1h-1zM12,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM19,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM25,18h1v1h-1zM28,18h1v1h-1zM29,18h1v1h-1zM30,18h1v1h-1zM32,18h1v1h-1zM4,19h1v1h-1zM5,19h1v1h-1zM6,19h1v1h-1zM8,19h1v1h-1zM9,19h1v1h-1zM13,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM18,19h1v1h-1zM19,19h1v1h-1zM21,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM27,19h1v1h-1zM31,19h1v1h-1zM32,19h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM15,20h1v1h-1zM17,20h1v1h-1zM18,20h1v1h-1zM19,20h1v1h-1zM21,20h1v1h-1zM24,20h1v1h-1zM27,20h1v1h-1zM31,20h1v1h-1zM4,21h1v1h-1zM5,21h1v1h-1zM9,21h1v1h-1zM12,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM22,21h1v1h-1zM24,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM28,21h1v1h-1zM29,21h1v1h-1zM31,21h1v1h-1zM32,21h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM9,22h1v1h-1zM10,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM16,22h1v1h-1zM17,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM24,22h1v1h-1zM30,22h1v1h-1zM32,22h1v1h-1zM6,23h1v1h-1zM8,23h1v1h-1zM9,23h1v1h-1zM11,23h1v1h-1zM16,23h1v1h-1zM17,23h1v1h-1zM19,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM23,23h1v1h-1zM26,23h1v1h-1zM27,23h1v1h-1zM28,23h1v1h-1zM31,23h1v1h-1zM32,23h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM11,24h1v1h-1zM13,24h1v1h-1zM14,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM23,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM29,24h1v1h-1zM32,24h1v1h-1zM12,25h1v1h-1zM13,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM24,25h1v1h-1zM28,25h1v1h-1zM32,25h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM7,26h1v1h-1zM8,26h1v1h-1zM9,26h1v1h-1zM10,26h1v1h-1zM12,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM16,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM29,26h1v1h-1zM30,26h1v1h-1zM32,26h1v1h-1zM4,27h1v1h-1zM10,27h1v1h-1zM13,27h1v1h-1zM14,27h1v1h-1zM15,27h1v1h-1zM16,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM28,27h1v1h-1zM31,27h1v1h-1zM4,28h1v1h-1zM6,28h1v1h-1zM7,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM12,28h1v1h-1zM13,28h1v1h-1zM16,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM19,28h1v1h-1zM21,28h1v1h-1zM23,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM4,29h1v1h-1zM6,29h1v1h-1zM7,29h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM13,29h1v1h-1zM19,29h1v1h-1zM20,29h1v1h-1zM25,29h1v1h-1zM32,29h1v1h-1zM4,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM13,30h1v1h-1zM14,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM20,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM29,30h1v1h-1zM30,30h1v1h-1zM31,30h1v1h-1zM32,30h1v1h-1zM4,31h1v1h-1zM10,31h1v1h-1zM14,31h1v1h-1zM15,31h1v1h-1zM21,31h1v1h-1zM22,31h1v1h-1zM24,31h1v1h-1zM25,31h1v1h-1zM26,31h1v1h-1zM28,31h1v1h-1zM29,31h1v1h-1zM31,31h1v1h-1zM32,31h1v1h-1zM4,32h1v1h-1zM5,32h1v1h-1zM6,32h1v1h-1zM7,32h1v1h-1zM8,32h1v1h-1zM9,32h1v1h-1zM10,32h1v1h-1zM12,32h1v1h-1zM15,32h1v1h-1zM17,32h1v1h-1zM19,32h1v1h-1zM21,32h1v1h-1zM22,32h1v1h-1zM24,32h1v1h-1zM28,32h1v1h-1zM29,32h1v1h-1zM31,32h1v1h-1z" fill="#000"/></svg><b>Stůl 4</b></div>
+      <div class="qr-phone"><div class="qr-scr">
+        <div class="qr-top"><b>Hospoda Na Rohu</b><small>Stůl 4 · objednávka</small></div>
+        <div class="qr-cat"><span class="on">Jídlo</span><span>Pivo</span><span>Nealko</span></div>
+        <div class="qr-item"><span>Svíčková, knedlík<br><i>189 Kč</i></span><em class="n">1</em></div>
+        <div class="qr-item"><span>Smažený sýr, hranolky<br><i>175 Kč</i></span><em class="n">2</em></div>
+        <div class="qr-item"><span>Gulášová polévka<br><i>79 Kč</i></span><em>+</em></div>
+        <div class="qr-item"><span>Utopenec<br><i>89 Kč</i></span><em>+</em></div>
+        <div class="qr-bot"><div>Odeslat objednávku · 539 Kč</div><p><span>🙋 Obsluha</span><span>💳 Platit</span></p></div>
+      </div></div>
+      <div class="qr-ping">📱 Stůl 4<small>nová objednávka</small></div>
     </div>
   </div>
 </section>
