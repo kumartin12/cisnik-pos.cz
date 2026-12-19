@@ -1,2 +1,2 @@
-2c07bb85713636729637b74b0534dc44f3eeaac45d259d40f9c960a41979289e  Cisnik-Setup-0.5.4.exe
-7906645e61867a1b5f5b936f5eaed92504dad0abd05bf52130829adba9301591  Cisnik-0.5.4-windows-portable.zip
+d72da7713204625f087f4ff1ae59d55f6dcaba8ee19cf7003fa2cef48d33a907  Cisnik-Setup-0.5.5.exe
+326d23d7104cd9cffa1992c57a3ee7b8e9746d6e47b3065cfb910b4a2ddf1b2d  Cisnik-0.5.5-windows-portable.zip
