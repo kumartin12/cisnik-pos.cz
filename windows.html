@@ -52,6 +52,18 @@
    "inLanguage": "cs"
   },
   {
+   "@type": "VideoObject",
+   "name": "Číšník pro Windows – QR objednávky ze stolu",
+   "description": "Host naskenuje QR kód na stole a objedná si z mobilu, obsluha objednávku přijme a bon vyjede v kuchyni. Zavolat obsluhu a Chci platit.",
+   "thumbnailUrl": [
+    "https://cisnik-pos.cz/cisnik-windows-qr-video.jpg"
+   ],
+   "uploadDate": "2026-12-19",
+   "duration": "PT52S",
+   "contentUrl": "https://cisnik-pos.cz/cisnik-windows-qr-video.mp4",
+   "inLanguage": "cs"
+  },
+  {
    "@type": "BreadcrumbList",
    "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Číšník POS", "item": "https://cisnik-pos.cz/"},
@@ -225,6 +237,22 @@
     <div class="card"><div class="ico">🔐</div><h3>Obsluha s PINem</h3><p>Každý se přihlásí svým PINem. Storno odeslané položky potvrdí vedoucí, do Správy smí jen ten, kdo má oprávnění. Zapomenutý PIN vedoucího vyřeší záchranný kód.</p></div>
     <div class="card"><div class="ico">💾</div><h3>Zálohy a výpadky</h3><p>Denní zálohy a každou hodinu kopie na flashku nebo do OneDrive. Se spouštěním po zapnutí počítače Číšník po výpadku proudu naběhne sám a telefony i tablety se znovu připojí.</p></div>
   </div>
+
+  <h2 id="qr">QR objednávky ze stolu</h2>
+  <div class="video">
+    <video id="qrvid" controls playsinline preload="none" poster="cisnik-windows-qr-video.jpg" aria-label="Ukázka QR objednávek ze stolu v Číšníkovi pro Windows (52 s)">
+      <source src="cisnik-windows-qr-video.mp4" type="video/mp4">
+    </video>
+  </div>
+  <p class="meta">Host si objedná z mobilu, obsluha objednávku přijme a bon vyjede v kuchyni. Zapnete ve Správě → QR objednávky, funguje ve Wi‑Fi vašeho podniku.</p>
+  <script>
+    if (matchMedia('(max-width: 700px)').matches) {
+      var qv = document.getElementById('qrvid');
+      qv.poster = 'cisnik-windows-qr-video-mobil.jpg';
+      qv.querySelector('source').src = 'cisnik-windows-qr-video-mobil.mp4';
+      qv.load();
+    }
+  </script>
 
   <h2 id="cisnici">Mobilní číšníci s Androidem</h2>
   <div class="phone">

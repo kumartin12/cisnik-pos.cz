@@ -27,6 +27,13 @@
       <video:content_loc>https://cisnik-pos.cz/cisnik-windows-video.mp4</video:content_loc>
       <video:duration>51</video:duration>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://cisnik-pos.cz/cisnik-windows-qr-video.jpg</video:thumbnail_loc>
+      <video:title>Číšník pro Windows – QR objednávky ze stolu</video:title>
+      <video:description>Host naskenuje QR kód na stole a objedná si z mobilu, obsluha objednávku přijme a bon vyjede v kuchyni.</video:description>
+      <video:content_loc>https://cisnik-pos.cz/cisnik-windows-qr-video.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+    </video:video>
   </url>
   <url><loc>https://cisnik-pos.cz/eet-2-0-pro-hospody.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cisnik-pos.cz/soukromi.html</loc><lastmod>2026-12-16</lastmod></url>
