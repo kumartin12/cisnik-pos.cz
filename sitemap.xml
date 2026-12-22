@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://cisnik-pos.cz/</loc><lastmod>2026-12-19</lastmod></url>
   <url>
-    <loc>https://cisnik-pos.cz/android.html</loc><lastmod>2026-12-19</lastmod>
+    <loc>https://cisnik-pos.cz/android.html</loc><lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://cisnik-pos.cz/cisnik-lite-video.jpg</video:thumbnail_loc>
       <video:title>Číšník Lite – ukázka pokladny pro Android</video:title>
@@ -36,5 +36,5 @@
     </video:video>
   </url>
   <url><loc>https://cisnik-pos.cz/eet-2-0-pro-hospody.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://cisnik-pos.cz/soukromi.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cisnik-pos.cz/soukromi.html</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
